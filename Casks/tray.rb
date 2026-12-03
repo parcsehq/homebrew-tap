@@ -1,6 +1,6 @@
 cask "tray" do
-  version "2.1.0"
-  sha256 "f1e36be71b6cebdedd827b59938ebce962bb576f04d347a33adb49484468b02e"
+  version "2.2.0"
+  sha256 "221656e4023ff8b4b7bf3e580c94b066593683cfa6948951f123d4d50799624c"
 
   url "https://releases.parcse.com/tray/#{version}/Tray-#{version}.dmg"
   name "Tray"
