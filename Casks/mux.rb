@@ -1,6 +1,6 @@
 cask "mux" do
-  version "1.4.0"
-  sha256 "f4cf0167eee0076565c1fef0b60d5f28e26dc390e178ee66c147e8b1c914e3b4"
+  version "1.5.0"
+  sha256 "8e8332db3ffeae730b476c024155b0fdeecf017736226228d509743cbf3efb4a"
 
   url "https://releases.parcse.com/mux/#{version}/Mux-#{version}.dmg"
   name "Mux"
