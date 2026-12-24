@@ -1,6 +1,6 @@
 cask "looq" do
-  version "2.0.4"
-  sha256 "5870ddfff67bafae549741e249a7f2c617f0e9add9df842f4d127743e621d333"
+  version "2.1.0"
+  sha256 "abebcd12ac754e044a0f85a67b7530033a8a2911d486896e2e76e89f571d5094"
 
   url "https://releases.parcse.com/looq/#{version}/Looq-#{version}.dmg"
   name "Looq"
