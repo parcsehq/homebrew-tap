@@ -1,6 +1,6 @@
 cask "upto" do
   version "1.5.1"
-  sha256 "ce0f57cb9e75ab823328b7d7bee8ad6d980763528c9f638e8c9f175fef3f739c"
+  sha256 "a6132a75ac14ceb5cc8d3303f920da6466fea4b203f83cc0a172c788d18b7571"
 
   url "https://releases.parcse.com/upto/#{version}/Upto-#{version}.dmg"
   name "Upto"
