@@ -1,6 +1,6 @@
 cask "sweeper" do
-  version "1.7.1"
-  sha256 "39f69d33f41609ff7cfed8b6124a20a392339f0da4e0ff49448141016550395b"
+  version "1.7.2"
+  sha256 "b05f0b46b5224250177148e72ef562873aaeacbd57b86b269a2f5dd2dda2af96"
 
   url "https://releases.parcse.com/sweeper/#{version}/Sweeper-#{version}.dmg"
   name "Sweeper"
